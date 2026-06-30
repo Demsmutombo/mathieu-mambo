@@ -4,10 +4,12 @@ export const profile = {
   initials: 'MM',
   title: 'Consultant Comptable et Financier',
   email: 'mathieumambo22@gmail.com',
-  phone: '+243 822 441 425',
-  phoneTel: '+243822441425',
-  whatsapp: '243822441425',
-  whatsappUrl: 'https://wa.me/243822441425?text=Bonjour%20Mathieu%20MAMBO%2C%20',
+  phoneLocal: '0815 496 782',
+  phone: '+243 815 496 782',
+  phoneDisplay: '0815 496 782 / +243 815 496 782',
+  phoneTel: '+243815496782',
+  whatsapp: '243815496782',
+  whatsappUrl: 'https://wa.me/243815496782?text=Bonjour%20Mathieu%20MAMBO%2C%20',
   mapsUrl: 'https://maps.google.com/?q=Kinshasa%2C%20R%C3%A9publique%20D%C3%A9mocratique%20du%20Congo',
   address: 'République Démocratique du Congo',
   origin: 'Sankuru, territoire de Lubefu',
@@ -40,7 +42,7 @@ export const aboutInfoFields = [
   { label: 'Nom', value: 'MAMBO OPOLA Mathieu' },
   { label: 'Profil', value: 'Consultant Comptable et Financier' },
   { label: 'Email', value: 'mathieumambo22@gmail.com', href: 'mailto:mathieumambo22@gmail.com', link: true },
-  { label: 'Téléphone', value: '+243 822 441 425' },
+  { label: 'Téléphone', value: profile.phoneDisplay },
   { label: 'Adresse', value: 'Kinshasa, RDC' },
   { label: 'Date de naissance', value: '27 novembre 1991' },
   { label: 'Nationalité', value: 'Congolaise' },
@@ -72,7 +74,7 @@ export const sidebarSkills = [
 
 export const socialLinks = [
   { name: 'Email', href: 'mailto:mathieumambo22@gmail.com', icon: 'email' },
-  { name: 'Téléphone', href: 'tel:+243822441425', icon: 'phone' },
+  { name: 'Téléphone', href: `tel:${profile.phoneTel}`, icon: 'phone' },
 ]
 
 export const services = [
@@ -353,7 +355,7 @@ export const contactCards = [
   {
     id: 'whatsapp',
     title: 'WhatsApp',
-    value: profile.phone,
+    value: profile.phoneDisplay,
     href: profile.whatsappUrl,
     linkLabel: 'Écrire sur WhatsApp',
     icon: 'whatsapp',
