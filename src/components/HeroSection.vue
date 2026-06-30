@@ -11,7 +11,8 @@ const { displayText } = useTypedText(profile.typedRoles)
       <img
         :src="profile.heroImage"
         alt=""
-        class="w-full h-full object-cover animate-hero-zoom"
+        class="hero-bg-image w-full h-full animate-hero-zoom"
+        :style="{ objectPosition: profile.heroImagePosition }"
       />
       <div class="absolute inset-0 bg-black/55" />
     </div>

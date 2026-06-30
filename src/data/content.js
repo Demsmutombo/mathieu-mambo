@@ -18,9 +18,10 @@ export const profile = {
   languages: 'Français, Lingála, Tetela (niveau bien) — Anglais, Tshiluba (niveau débutant)',
   linkedin: null,
   linkedinLabel: null,
-  heroImage: '/assets/img/hero-img.jpg',
-  profileImage: '/assets/img/hero-img.jpg',
-  aboutImage: '/assets/img/hero-img.jpg',
+  heroImage: '/assets/img/mambo%20(1).jpeg',
+  heroImagePosition: 'center 42%',
+  profileImage: '/assets/img/mambo%20(2).jpeg',
+  aboutImage: '/assets/img/mambo%20(3).jpeg',
   heroTitle: 'Découvrez mon Expertise Financière !',
   heroSubtitle: 'Plus de 10 ans d\'expertise en gestion financière et comptable dans les projets de santé et de développement.',
   heroBadge: {
@@ -163,7 +164,7 @@ export const education = [
   },
   {
     title: 'Diplômé d\'État en Sciences Commerciales et Administratives',
-    school: 'République Démocratique du Congo',
+    school: 'Collège Saint Pierre, Kinshasa',
     period: '',
   },
 ]
@@ -240,7 +241,7 @@ export const experience = [
 ]
 
 export const resumeIntro =
-  'Consultant comptable et financier avec plus de 10 ans d\'expérience en gestion financière et comptable au sein de projets de santé et de développement.'
+  'Consultant comptable et financier avec plus de 10 ans d\'expérience en gestion financière et comptable au sein des projets de santé et de développement. Actuellement Consultant Comptable chez CEP-O (Projet PASEA), je suis spécialisé dans la gestion financière de projets financés par la Banque Mondiale, le Fonds Mondial-GAVi, l\'Union Européenne et l\'État.'
 
 export const portfolioIntro =
   'Aperçu de mes missions en comptabilité, audit et gestion financière au sein de projets de développement et de santé en RDC.'
@@ -254,64 +255,64 @@ export const portfolioFilters = [
 export const portfolioItems = [
   {
     id: 1,
-    thumb: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(1).jpeg',
+    full: '/assets/img/mambo%20(1).jpeg',
     category: 'projets',
     label: 'Projet PASEA',
   },
   {
     id: 2,
-    thumb: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(2).jpeg',
+    full: '/assets/img/mambo%20(2).jpeg',
     category: 'projets',
     label: 'Gestion financière',
   },
   {
     id: 3,
-    thumb: 'https://images.unsplash.com/photo-1524178232363-15f790690a58?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1524178232363-15f790690a58?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(3).jpeg',
+    full: '/assets/img/mambo%20(3).jpeg',
     category: 'formations',
     label: 'Formation',
   },
   {
     id: 4,
-    thumb: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(4).jpeg',
+    full: '/assets/img/mambo%20(4).jpeg',
     category: 'formations',
     label: 'Expertise comptable',
   },
   {
     id: 5,
-    thumb: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(1).jpeg',
+    full: '/assets/img/mambo%20(1).jpeg',
     category: 'projets',
     label: 'Projet santé',
   },
   {
     id: 6,
-    thumb: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(2).jpeg',
+    full: '/assets/img/mambo%20(2).jpeg',
     category: 'formations',
     label: 'OHADA',
   },
   {
     id: 7,
-    thumb: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(3).jpeg',
+    full: '/assets/img/mambo%20(3).jpeg',
     category: 'projets',
     label: 'Audit',
   },
   {
     id: 8,
-    thumb: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(4).jpeg',
+    full: '/assets/img/mambo%20(4).jpeg',
     category: 'projets',
     label: 'Projet FM',
   },
   {
     id: 9,
-    thumb: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&q=80',
-    full: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1400&q=80',
+    thumb: '/assets/img/mambo%20(1).jpeg',
+    full: '/assets/img/mambo%20(1).jpeg',
     category: 'formations',
     label: 'SYCEBNL',
   },

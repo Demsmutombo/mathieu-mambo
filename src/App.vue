@@ -8,7 +8,6 @@ import HeroSection from './components/HeroSection.vue'
 import AboutSection from './components/AboutSection.vue'
 import ResumeSection from './components/ResumeSection.vue'
 import PortfolioSection from './components/PortfolioSection.vue'
-import VideoSection from './components/VideoSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import AppFooter from './components/AppFooter.vue'
 import ScrollToTop from './components/ScrollToTop.vue'
@@ -45,7 +44,6 @@ function onSplashComplete() {
       <AboutSection />
       <ResumeSection />
       <PortfolioSection />
-      <VideoSection />
       <ContactSection />
     </main>
 

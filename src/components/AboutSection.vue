@@ -1,5 +1,5 @@
 <script setup>
-import { about, aboutInfoFields, skills, languageSkills } from '../data/content.js'
+import { about, aboutInfoFields, skills, languageSkills, profile } from '../data/content.js'
 import SkillBar from './SkillBar.vue'
 </script>
 
@@ -10,9 +10,9 @@ import SkillBar from './SkillBar.vue'
         <!-- Colonne gauche : infos + compétences -->
         <div class="lg:col-span-5">
           <img
-            src="/assets/img/hero-img.jpg"
-            alt="Photo de profil"
-            class="w-full max-w-sm mx-auto lg:mx-0 rounded-sm shadow-md dark:shadow-black/40 mb-8 object-cover aspect-[3/4]"
+            :src="profile.aboutImage"
+            alt="Photo de Mathieu Mambo"
+            class="w-full max-w-sm mx-auto lg:mx-0 rounded-sm shadow-md dark:shadow-black/40 mb-8 object-cover object-[50%_20%] aspect-[3/4]"
           />
 
           <div class="space-y-2.5 mb-10 text-sm">

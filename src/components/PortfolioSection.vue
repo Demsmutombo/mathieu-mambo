@@ -59,7 +59,7 @@ function closeLightbox() {
             loading="lazy"
             decoding="async"
             referrerpolicy="no-referrer-when-downgrade"
-            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+            class="w-full h-full object-cover object-[50%_20%] transition-transform duration-500 group-hover:scale-110"
           />
           <div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors" />
         </div>
