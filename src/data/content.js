@@ -345,6 +345,8 @@ export const contactCards = [
     linkLabel: 'Voir sur Maps',
     icon: 'maps',
     variant: 'maps',
+    iconBg: 'linear-gradient(135deg, #f59e0b 0%, #ea580c 100%)',
+    linkColor: '#d97706',
     external: true,
   },
   {
@@ -355,6 +357,8 @@ export const contactCards = [
     linkLabel: 'Écrire sur WhatsApp',
     icon: 'whatsapp',
     variant: 'whatsapp',
+    iconBg: 'linear-gradient(135deg, #25d366 0%, #128c7e 100%)',
+    linkColor: '#128c7e',
     external: true,
   },
   {
@@ -365,6 +369,8 @@ export const contactCards = [
     linkLabel: 'Envoyer un email',
     icon: 'email',
     variant: 'email',
+    iconBg: 'linear-gradient(135deg, #3b82f6 0%, #2563eb 100%)',
+    linkColor: '#2563eb',
     external: false,
   },
 ]

@@ -213,21 +213,6 @@
     transform: translateY(-6px);
   }
 
-  .contact-card--maps:hover {
-    border-color: #f59e0b;
-    box-shadow: 0 16px 40px rgba(245, 158, 11, 0.2);
-  }
-
-  .contact-card--whatsapp:hover {
-    border-color: #25d366;
-    box-shadow: 0 16px 40px rgba(37, 211, 102, 0.2);
-  }
-
-  .contact-card--email:hover {
-    border-color: #3b82f6;
-    box-shadow: 0 16px 40px rgba(59, 130, 246, 0.2);
-  }
-
   .contact-icon-wrap {
     width: 4rem;
     height: 4rem;
@@ -244,18 +229,6 @@
     transform: scale(1.08);
   }
 
-  .contact-icon--maps {
-    background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
-  }
-
-  .contact-icon--whatsapp {
-    background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
-  }
-
-  .contact-icon--email {
-    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-  }
-
   .contact-card-link {
     display: inline-flex;
     align-items: center;
@@ -266,14 +239,6 @@
     text-transform: uppercase;
     letter-spacing: 0.05em;
   }
-
-  .contact-card-link--maps { color: #d97706; }
-  .contact-card-link--whatsapp { color: #128c7e; }
-  .contact-card-link--email { color: #2563eb; }
-
-  .dark .contact-card-link--maps { color: #fbbf24; }
-  .dark .contact-card-link--whatsapp { color: #25d366; }
-  .dark .contact-card-link--email { color: #60a5fa; }
 
   .contact-cta-box {
     padding: 2rem;
@@ -344,6 +309,39 @@
     background-color: #9ca3af;
     color: #111827;
   }
+}
+
+/* Contact — styles hors @layer pour éviter la purge Tailwind */
+.contact-icon-svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+}
+
+.contact-card--maps:hover {
+  border-color: #f59e0b;
+  box-shadow: 0 16px 40px rgba(245, 158, 11, 0.2);
+}
+
+.contact-card--whatsapp:hover {
+  border-color: #25d366;
+  box-shadow: 0 16px 40px rgba(37, 211, 102, 0.2);
+}
+
+.contact-card--email:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 16px 40px rgba(59, 130, 246, 0.2);
+}
+
+.footer-gold-link {
+  color: #d4af37;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-gold-link:hover {
+  color: #f0d060;
 }
 
 /* Bouton WhatsApp flottant */

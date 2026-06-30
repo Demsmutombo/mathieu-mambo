@@ -18,7 +18,7 @@ import { profile } from '../data/content.js'
             href="https://www.onememoria.com"
             target="_blank"
             rel="noopener noreferrer"
-            class="text-primary font-semibold hover:text-blue-300 transition-colors ml-1"
+            class="footer-gold-link ml-1"
           >
             One Memoria
           </a>
